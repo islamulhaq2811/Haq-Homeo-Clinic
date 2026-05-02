@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "linkedin": {
-      "command": "uvx",
-      "args": ["linkedin-mcp-server"],
-      "transport": "stdio"
-    }
-  }
-}
